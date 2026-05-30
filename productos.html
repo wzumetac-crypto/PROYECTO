@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Productos & Servicios</title>
+<div>
+<footer style="
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0,0,0,0.75);
+        border-top: 1px solid rgba(124,58,237,0.25);
+        padding:  12px 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-sizing: border-box;
+        z-index: 100;
+    ">
+        <span style="font-size: 26px; color: #06b6d4; letter-spacing: 1px;">JZ FIX CENTER</span>
+        <span style="font-size: 23px; color: #8888aa;">© 2026 JZ FIX CENTER · Todos los derechos reservados</span>
+        <div style="display: flex; gap: 15px;">
+            <a href="https://facebook.com" target="_blank" style="width:40px; height:40px; border-radius:9px; border:4px solid rgba(124,58,237,0.25); background:#1a1a26; display:flex; align-items:center; justify-content:center; color:#8888aa; text-decoration:none; font-size:19px;">f</a>
+            <a href="https://instagram.com" target="_blank" style="width:40px; height:40px; border-radius:9px; border:4px solid rgba(124,58,237,0.25); background:#1a1a26; display:flex; align-items:center; justify-content:center; color:#8888aa; text-decoration:none; font-size:19px;">ig</a>
+            <a href="https://twitter.com" target="_blank" style="width:40px; height:40px; border-radius:9px; border: 4px solid rgba(124,58,237,0.25); background:#1a1a26; display:flex; align-items:center; justify-content:center; color:#8888aa; text-decoration:none; font-size:19px;">X</a>
+            <a href="https://linkedin.com" target="_blank" style="width:40px; height:40px; border-radius:9px; border:4px solid rgba(124,58,237,0.25); background:#1a1a26; display:flex; align-items:center; justify-content:center; color:#8888aa; text-decoration:none; font-size:19px;">in</a>
+        </div>
+    </footer>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      /* === IMAGEN DE FONDO: FONDO.AVIF === */
+      background-image: url('FONDO.AVIF');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: system-ui, 'Segoe UI', 'Inter', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      color: #1a2c3e;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+    }
+
+     
+
+    /* Contenedor principal TRANSPARENTE (efecto cristal) */
+    .container {
+  max-width: 1280px;
+  margin-top: 80px;      
+  margin-left: auto;     
+  margin-right: auto;    
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 2rem;
+  box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  padding: 2.5rem 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+    /* Encabezado principal */
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #fff, #e0f0f5);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-bottom: 0.5rem;
+    }
+
+    .tagline {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #ffffff;
+      border-left: 4px solid #ffffff;
+      padding-left: 1rem;
+      margin: 1rem 0 1.5rem 0;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    }
+
+    .descripcion-servicios {
+      font-size: 1rem;
+      color: #f8f9fc;
+      margin-bottom: 2.5rem;
+      max-width: 85%;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+      padding-bottom: 1rem;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+      font-weight: 500;
+    }
+
+    /* Grid de cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0 2.5rem;
+    }
+
+    /* Cards completamente transparentes con efecto glass */
+    .card {
+      background: rgba(255, 255, 255, 0.2);     /* fondo transparente */
+      backdrop-filter: blur(5px);
+      border-radius: 1.5rem;
+      padding: 1.5rem 1.3rem 1.8rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 28px rgba(0, 0, 0, 0.2);
+      background: rgba(255, 255, 255, 0.3);
+      border-color: rgba(255, 255, 255, 0.7);
+    }
+
+    .card h3 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: #ffffff;
+      letter-spacing: -0.2px;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #f0f5f9;
+      margin-bottom: 1.2rem;
+      line-height: 1.45;
+      text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+      font-weight: 500;
+    }
+
+    .precio {
+      font-weight: 800;
+      font-size: 1.3rem;
+      color: #ffecb3;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(2px);
+      display: inline-block;
+      padding: 0.25rem 0.9rem;
+      border-radius: 60px;
+      margin-top: 0.5rem;
+      letter-spacing: -0.2px;
+      border: 1px solid rgba(255,255,200,0.4);
+    }
+
+    hr {
+      margin: 1.8rem 0 1.2rem;
+      border: none;
+      height: 1px;
+      background: linear-gradient(to right, rgba(255,255,255,0.2), rgba(255,255,255,0.8), rgba(255,255,255,0.2));
+    }
+
+    .nueva-ventana {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #fff3e0;
+      background: rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(4px);
+      display: inline-block;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      letter-spacing: 0.3px;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,255,210,0.4);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.25);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #ffffff;
+      word-spacing: 1.2rem;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    }
+
+    footer span {
+      word-spacing: normal;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 1rem;
+      }
+      .container {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 2.3rem;
+      }
+      .descripcion-servicios {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+       <nav style="
+        position: fixed;
+        top: 0;
+        left:0; 
+        right: 0;
+        background: rgba(0,0,0,0.75);
+        padding: 19px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 12px;
+        z-index: 100;
+        box-sizing: border-box;
+    ">
+        <a href="index.html" style="color: #aaa; text-decoration: none; font-size: 30px; letter-spacing: 1px; text-transform: uppercase; font-family: Arial;">Inicio/</a>
+        <a href="productos.html" style="color: #aaa; text-decoration: none; font-size: 30px; letter-spacing: 1px; text-transform: uppercase; font-family: Arial;">Productos</a>
+        <a href="productos.html" style="color: #aaa; text-decoration: none; font-size: 30px; letter-spacing: 1px; text-transform: uppercase; font-family: Arial;">Servicios/</a>
+        <a href="acerca.html" style="color: #aaa; text-decoration: none; font-size: 30px; letter-spacing: 1px; text-transform: uppercase; font-family: Arial;">Acerca de</a>
+    </nav>
+
+    
+    
+<div class="container">
+  <h1>JZ FIX CENTER</h1>
+  <div class="tagline">Productos & Servicios</div>
+  <div class="descripcion-servicios">
+    Diseñados para resolver problemas reales con tecnología moderna. Cada servicio incluye soporte post-entrega y documentación detallada.
+  </div>
+
+  <div class="cards-grid">
+    <!-- Sitio Web Corporativo -->
+    <div class="card">
+      <h3>ACCESORIOS ELECTRONICOS </h3>
+      <p> ➣pantallas para celurales <br>➣baterias <br>➣cargadores <br>➣conectores de carga <br>➣ teclados laptop<br>➣ventiladores y dispadores<br>➣ placas electronicas</p>
+      <div class="precio">con descuentos del 3%</div>
+    </div>
+    <!-- Automatización con IA -->
+    <div class="card">
+      <h3>REPUESTOS Y COMPONENTES</h3>
+      <p>➣fundas y protectores<br>➣mauses y teclados<br>➣audifonos<br>➣Adaptadores USB,HDMI, etc<br>➣bases para laptos </p>
+      <div class="precio">con descuetnto del 1% </div>
+    </div>
+    <!-- Dashboard Analytics -->
+    <div class="card">
+      <h3>HERRAMINETAS</h3>
+      <p>➣soldadores<br>➣multimetros<br>➣pinsas y kit de reparacion<br>➣pasta termica<br>➣desatornilladore</p>
+      <div class="precio">con decuento del 3% </div>
+    </div>
+    <!-- Tienda en línea (con el texto "cámara de compras" tal como viene en la imagen) -->
+    <div class="card">
+      <h3>SERVICIOS</h3>
+      <p>➣reparaciones<br>➣recuperacion de datos<br>➣mantenimiento preventivo<br>➣limpieza de sofware</p>
+      <div class="precio">garantia de 1 año</div>
+    </div>
+
+  <hr />
+  <div style="text-align: center;">
+</div>
+
+</body>
+</html>
